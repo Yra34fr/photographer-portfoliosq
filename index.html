@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Софія Ковальчук Фотограф</title>
+<meta name="claude:search" content="Сайт-візитівка фотографа українською: головний екран з анімованим світлом, портфоліо з фільтрами та переглядом, блок про фотографа, ціни на фотосесії і форма запису. Темний кінематографічний стиль, шаблон для сайту портретного та весільного фотографа.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Ідея: кіно-темна сцена, тепле бурштинове світло як акцент, великий курсивний заголовок, портфоліо-мозаїка. */
+:root{--bg:#0d0e11;--bg2:#14161b;--ink:#f2ece3;--mute:#a39d93;--line:#2a2c33;--accent:#e9b57c;--accent2:#d9826a;
+--display:"Cormorant Garamond","Times New Roman",serif;--body:"Manrope","Segoe UI",Arial,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;text-wrap:balance}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:99px;background:var(--accent);color:#1a1209;font:700 14px var(--body);letter-spacing:.04em;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px -8px rgba(233,181,124,.55);background:#f3c592}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid #ffffff44}
+.btn.ghost:hover{background:#ffffff12;box-shadow:none}
+@keyframes rise{from{transform:translateY(26px)}to{transform:none}}
+.rv{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:#0d0e11cc;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{font-family:var(--display);font-size:26px;font-style:italic;letter-spacing:.01em}
+.logo b{font-weight:500;color:var(--accent)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.nav ul a{color:var(--mute);transition:color .2s}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{padding:10px 22px;font-size:13px}
+@media(max-width:820px){.nav ul{display:none}}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="На початок">Софія <b>Ковальчук</b></a>
+    <ul>
+      <li><a href="#portfolio">Портфоліо</a></li>
+      <li><a href="#about">Про мене</a></li>
+      <li><a href="#prices">Ціни</a></li>
+      <li><a href="#booking">Контакти</a></li>
+    </ul>
+    <a class="btn" href="#booking">Записатись</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:760px;padding:150px 0 90px;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 30% 100%,#0d0e11 5%,transparent 60%),linear-gradient(#0d0e1100 60%,#0d0e11)}
+.hero h1{font-size:clamp(54px,10.5vw,158px);letter-spacing:-.02em;margin:22px 0 28px}
+.hero h1 em{color:var(--accent);font-style:italic;padding-right:.06em}
+.hero p.lead{max-width:520px;color:#d4cec4;font-size:18px;font-weight:300}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero .meta{position:absolute;right:20px;bottom:34px;writing-mode:vertical-rl;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.hero .stats{display:flex;gap:46px;margin-top:56px;flex-wrap:wrap}
+.hero .stats div{border-left:1px solid #ffffff30;padding-left:16px}
+.hero .stats b{display:block;font:italic 400 40px/1 var(--display);color:var(--ink)}
+.hero .stats span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+@media(max-width:700px){.hero{padding-top:120px;min-height:680px}.hero .meta{display:none}.hero .stats{gap:26px}}
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;background:var(--bg)}
+.marq div{display:flex;gap:46px;width:max-content;animation:mq 38s linear infinite;font:italic 400 34px var(--display);color:#6e6a63;white-space:nowrap}
+.marq i{color:var(--accent);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<section class="hero" id="top">
+  <canvas id="bokeh" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow rv">Фотограф · Київ та подорожі</span>
+    <h1 class="rv" style="animation-delay:.1s">Світло,<br>яке <em>запам’ятається</em></h1>
+    <p class="lead rv" style="animation-delay:.2s">Портретні, парні та сімейні фотосесії без напруги й завчених поз. Ви просто живете в кадрі, а я ловлю момент.</p>
+    <div class="cta rv" style="animation-delay:.3s">
+      <a class="btn" href="#booking">Записатись на фотосесію</a>
+      <a class="btn ghost" href="#portfolio">Дивитись роботи</a>
+    </div>
+    <div class="stats rv" style="animation-delay:.4s">
+      <div><b>8 років</b><span>у професії</span></div>
+      <div><b>420+</b><span>фотосесій</span></div>
+      <div><b>3 дні</b><span>до перших кадрів</span></div>
+    </div>
+  </div>
+  <div class="meta">Прокрутіть вниз</div>
+</section>
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.sec{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.head h2{font-size:clamp(42px,6vw,84px);margin-top:12px}
+.head h2 em{color:var(--accent)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{background:none;border:1px solid var(--line);color:var(--mute);padding:9px 18px;border-radius:99px;font:500 13px var(--body);cursor:pointer;transition:.2s}
+.filters button:hover{color:var(--ink);border-color:#555}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#111;border-color:var(--ink)}
+.grid{column-count:3;column-gap:16px}
+@media(max-width:900px){.grid{column-count:2}}
+@media(max-width:520px){.grid{column-count:1}}
+.ph{break-inside:avoid;margin-bottom:16px;position:relative;overflow:hidden;border-radius:6px;cursor:zoom-in;background:var(--bg2);border:0;display:block;width:100%;padding:0;text-align:left;color:inherit}
+.ph canvas{display:block;width:100%;height:auto;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.ph:hover canvas{transform:scale(1.06)}
+.ph span{position:absolute;left:0;right:0;bottom:0;padding:50px 18px 16px;background:linear-gradient(#0000,#000000d0);transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.7,.2,1);display:flex;justify-content:space-between;align-items:flex-end}
+.ph:hover span,.ph:focus-visible span{transform:none}
+.ph b{font:italic 400 24px var(--display)}
+.ph small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.note{margin-top:22px;font-size:13px;color:var(--mute)}
+.lb{position:fixed;inset:0;z-index:100;background:#050507f2;display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}
+.lb figure{max-width:min(92vw,980px);max-height:88vh;display:flex;flex-direction:column;gap:12px;align-items:center}
+.lb canvas{max-width:100%;max-height:78vh;width:auto;height:auto;border-radius:4px;box-shadow:0 40px 120px #000}
+.lb figcaption{font:italic 24px var(--display)}
+.lb figcaption small{font:500 11px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-left:12px}
+.lb button{position:absolute;background:#ffffff14;border:1px solid #ffffff30;color:var(--ink);width:52px;height:52px;border-radius:50%;font-size:22px;cursor:pointer;transition:background .2s}
+.lb button:hover{background:#ffffff30}
+.lb .x{top:20px;right:20px}.lb .p{left:20px}.lb .n{right:20px}
+@media(max-width:600px){.lb .p,.lb .n{top:auto;bottom:20px}.lb .p{left:calc(50% - 62px)}.lb .n{right:calc(50% - 62px)}}
+</style>
+<section class="sec" id="portfolio">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow">01 · Портфоліо</span><h2>Кадри, що <em>дихають</em></h2></div>
+      <div class="filters" role="group" aria-label="Фільтр за жанром">
+        <button aria-pressed="true" data-f="all">Усі</button>
+        <button aria-pressed="false" data-f="Портрет">Портрет</button>
+        <button aria-pressed="false" data-f="Love story">Love story</button>
+        <button aria-pressed="false" data-f="Сім’я">Сім’я</button>
+        <button aria-pressed="false" data-f="Бренд">Бренд</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">Тут демонстраційні композиції. Замініть їх своїми знімками: у блоці скрипта є інструкція.</p>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Перегляд фото">
+  <button class="x" id="lbx" aria-label="Закрити">×</button>
+  <button class="p" id="lbp" aria-label="Попереднє">←</button>
+  <figure><canvas id="lbc" width="1000" height="1250"></canvas><figcaption id="lbt"></figcaption></figure>
+  <button class="n" id="lbn" aria-label="Наступне">→</button>
+</div>
+
+<style>
+.about{background:var(--bg2);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.portrait{position:relative}
+.portrait canvas{width:100%;height:auto;display:block;border-radius:200px 200px 6px 6px}
+.portrait::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--accent);border-radius:200px 200px 6px 6px;z-index:-1;opacity:.5}
+.about h2{font-size:clamp(40px,5.4vw,74px);margin:12px 0 24px}
+.about h2 em{color:var(--accent)}
+.about p{color:#cfc9bf;max-width:560px;margin-bottom:16px;font-weight:300;font-size:17px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px;max-width:560px}
+.facts div{border-top:1px solid var(--line);padding-top:14px}
+.facts b{display:block;font:italic 400 26px var(--display);color:var(--accent)}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:56px}.portrait{max-width:380px;margin-inline:12px 0}}
+</style>
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="portrait"><canvas id="pc" width="800" height="1000" role="img" aria-label="Місце для портрета фотографа"></canvas></div>
+    <div>
+      <span class="eyebrow">02 · Про фотографа</span>
+      <h2>Привіт, я <em>Софія</em></h2>
+      <p>Знімаю людей так, щоб вони впізнавали себе: справжніх, теплих, без гламурної маски. Починала з репортажів, тому добре відчуваю момент, коли в кадрі народжується емоція.</p>
+      <p>Перед зйомкою ми обговорюємо настрій, локацію і одяг, а на сесії я підказую, куди дивитись і що робити з руками. Вам лишається бути собою.</p>
+      <div class="facts">
+        <div><b>Природне світло</b><span>золота година, студія, вечірнє місто</span></div>
+        <div><b>Готові фото</b><span>від 3 робочих днів</span></div>
+        <div><b>Підказки в кадрі</b><span>позування без «деревʼяності»</span></div>
+        <div><b>Виїзд</b><span>по Україні та за кордон</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.prices .wrap>p{color:var(--mute);max-width:520px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.card{position:relative;border:1px solid var(--line);border-radius:10px;padding:38px 32px;background:linear-gradient(160deg,#171920,#101216);display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);border-color:#4a4338}
+.card.top{border-color:var(--accent);background:linear-gradient(160deg,#241b12,#13110f)}
+.card.top::before{content:"Найпопулярніший";position:absolute;top:-13px;left:32px;background:var(--accent);color:#1a1209;font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.card h3{font-size:38px;font-style:italic}
+.card .pr{font:400 54px/1 var(--display);margin:18px 0 6px}
+.card .pr small{font:400 16px var(--body);color:var(--mute)}
+.card .tm{color:var(--accent);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px}
+.card ul{list-style:none;display:grid;gap:11px;margin-bottom:34px;color:#d2ccc2;font-size:15px;flex:1}
+.card li{padding-left:26px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:1px;background:var(--accent)}
+.card .btn{justify-content:center}
+@media(max-width:900px){.cards{grid-template-columns:1fr;max-width:480px}}
+</style>
+<section class="sec prices" id="prices">
+  <div class="wrap">
+    <span class="eyebrow">03 · Послуги та ціни</span>
+    <div class="head" style="margin-bottom:0"><h2>Обирайте <em>формат</em></h2></div>
+    <p>Ціни вказано орієнтовно. Індивідуальні зйомки, весілля та комерційні проєкти розраховую окремо.</p>
+    <div class="cards">
+      <article class="card">
+        <h3>Міні</h3><div class="pr">2 500 <small>₴</small></div><div class="tm">1 година</div>
+        <ul><li>1 локація</li><li>15 оброблених фото</li><li>Консультація щодо образу</li><li>Готово за 5 днів</li></ul>
+        <button class="btn ghost pick" data-type="Міні-сесія (1 година)">Обрати «Міні»</button>
+      </article>
+      <article class="card top">
+        <h3>Стандарт</h3><div class="pr">4 500 <small>₴</small></div><div class="tm">2 години</div>
+        <ul><li>До 2 локацій</li><li>40 оброблених фото</li><li>Допомога з одягом і стилем</li><li>Онлайн-галерея для вибору</li><li>Готово за 7 днів</li></ul>
+        <button class="btn pick" data-type="Стандарт (2 години)">Обрати «Стандарт»</button>
+      </article>
+      <article class="card">
+        <h3>Преміум</h3><div class="pr">8 000 <small>₴</small></div><div class="tm">4 години</div>
+        <ul><li>До 3 локацій</li><li>80 оброблених фото</li><li>Повний супровід дня</li><li>Друкована фотокнига 20×20</li><li>Готово за 10 днів</li></ul>
+        <button class="btn ghost pick" data-type="Преміум (4 години)">Обрати «Преміум»</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.book{background:radial-gradient(ellipse at 85% 0,#2a1d12 0,transparent 55%),var(--bg2);border-top:1px solid var(--line)}
+.book .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.book h2{font-size:clamp(42px,6vw,84px);margin:12px 0 22px}
+.book h2 em{color:var(--accent)}
+.book .intro{color:#cfc9bf;font-weight:300;max-width:440px;margin-bottom:38px}
+.contacts{display:grid;gap:18px;font-style:normal}
+.contacts div{display:grid;grid-template-columns:110px 1fr;border-top:1px solid var(--line);padding-top:14px;gap:10px}
+.contacts dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.contacts dd{font-size:18px}
+.contacts a:hover{color:var(--accent)}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.soc a{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);padding:10px 18px;border-radius:99px;font-size:14px;transition:.25s}
+.soc a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.soc svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+form{background:#0d0e11cc;border:1px solid var(--line);border-radius:12px;padding:40px;display:grid;gap:22px;backdrop-filter:blur(6px)}
+form h3{font-size:34px;font-style:italic}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+input,select,textarea{width:100%;background:#16181e;border:1px solid var(--line);color:var(--ink);padding:14px 16px;border-radius:8px;font:400 16px var(--body);letter-spacing:0;text-transform:none;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px #e9b57c26}
+input[aria-invalid="true"]{border-color:var(--accent2)}
+.err{color:var(--accent2);font-size:13px;letter-spacing:0;text-transform:none;min-height:0}
+input[type=date]{color-scheme:dark}
+.hint{font-size:13px;color:var(--mute)}
+.ok{display:none;text-align:center;padding:30px 10px;gap:14px;justify-items:center}
+.ok.on{display:grid}
+.ok .ring{width:74px;height:74px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center;color:var(--accent);font-size:32px}
+.ok h3{font-size:40px}
+.ok pre{white-space:pre-wrap;text-align:left;background:#16181e;border:1px solid var(--line);border-radius:8px;padding:16px;font:400 14px/1.6 var(--body);width:100%;color:#d2ccc2}
+.ok .demo{font-size:13px;color:var(--mute);max-width:420px}
+@media(max-width:900px){.book .wrap{grid-template-columns:1fr;gap:50px}}
+@media(max-width:520px){form{padding:26px 20px}.row{grid-template-columns:1fr}.contacts div{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="sec book" id="booking">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">04 · Контакти та запис</span>
+      <h2>Створимо <em>ваші</em> кадри</h2>
+      <p class="intro">Залиште заявку, і я напишу вам протягом доби, щоб узгодити дату, локацію та настрій зйомки.</p>
+      <dl class="contacts">
+        <div><dt>Телефон</dt><dd><a href="tel:+380000000000">+380 00 000 00 00</a></dd></div>
+        <div><dt>Telegram</dt><dd><a href="#">@sofia_photo</a></dd></div>
+        <div><dt>Пошта</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd></div>
+        <div><dt>Студія</dt><dd>Київ, вул. Прикладна, 10<br><span class="hint">за попереднім записом, пн–нд 10:00–20:00</span></dd></div>
+      </dl>
+      <div class="soc">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Instagram</a>
+        <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l5.5 2L10 19l3-3.5L18 20z"/><path d="m8.5 13 9-6.5"/></svg>Telegram</a>
+        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.6 2 4.3 5 4.5"/></svg>TikTok</a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg>Facebook</a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M11 8c3-1 5 1 4.5 3.5S13 15 11.5 14.5M11 9l-2 9"/></svg>Pinterest</a>
+      </div>
+    </div>
+
+    <div>
+      <form id="form" novalidate>
+        <h3>Заявка на фотосесію</h3>
+        <div class="row">
+          <label for="f-name">Ваше ім’я
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Наприклад, Олена" required>
+            <span class="err" id="e-name"></span>
+          </label>
+          <label for="f-contact">Телефон або Telegram
+            <input id="f-contact" name="contact" type="text" autocomplete="tel" placeholder="+380… або @нікнейм" required>
+            <span class="err" id="e-contact"></span>
+          </label>
+        </div>
+        <div class="row">
+          <label for="f-type">Вид фотосесії
+            <select id="f-type" name="type" required>
+              <option value="">Оберіть із переліку</option>
+              <option>Портретна сесія</option>
+              <option>Love story / парна</option>
+              <option>Сімейна фотосесія</option>
+              <option>Бренд і контент для бізнесу</option>
+              <option>Вагітність</option>
+              <option>Міні-сесія (1 година)</option>
+              <option>Стандарт (2 години)</option>
+              <option>Преміум (4 години)</option>
+              <option>Інше (опишу нижче)</option>
+            </select>
+            <span class="err" id="e-type"></span>
+          </label>
+          <label for="f-date">Бажана дата
+            <input id="f-date" name="date" type="date">
+            <span class="err" id="e-date"></span>
+          </label>
+        </div>
+        <label for="f-msg">Додаткові побажання
+          <textarea id="f-msg" name="msg" placeholder="Локація, настрій, кількість людей, ідеї з Pinterest…"></textarea>
+        </label>
+        <button class="btn" type="submit">Надіслати заявку →</button>
+        <p class="hint">Натискаючи кнопку, ви погоджуєтесь на обробку контактів лише для відповіді на заявку.</p>
+      </form>
+      <div class="ok" id="ok" role="status" aria-live="polite">
+        <div class="ring">✓</div>
+        <h3>Дякуємо, заявку прийнято</h3>
+        <p id="ok-text" style="color:#cfc9bf"></p>
+        <pre id="ok-sum"></pre>
+        <p class="demo" id="ok-demo"></p>
+        <button class="btn ghost" id="ok-again" type="button">Нова заявка</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a:hover{color:var(--accent)}
+</style>
+<footer><div class="wrap"><span>© 2026 Софія Ковальчук. Усі права захищені.</span><a href="#top">Нагору ↑</a></div></footer>
+
+<script>
+/* ===== НАЛАШТУВАННЯ (змініть під себе) =====
+   endpoint: адреса для відправки заявки. Варіанти:
+   1) Formspree:  "https://formspree.io/f/ВАШ_ID"
+   2) Telegram-бот: "https://api.telegram.org/bot<TOKEN>/sendMessage" і chatId нижче
+   Поки endpoint порожній, форма працює в демо-режимі і нічого нікуди не шле. */
+var CONFIG = { endpoint: "", chatId: "" };
+
+/* ===== ФОТО =====
+   Зараз плитки малюються кодом як заглушки. Щоб поставити власні фото:
+   у масиві PHOTOS додайте поле src: "photos/01.jpg" і при створенні плитки
+   замініть <canvas> на <img src>. Або напишіть мені, і я це зроблю за вас. */
+
+/* ---------- утиліти ---------- */
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function $(s,r){return (r||document).querySelector(s)}
+var reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+/* ---------- шапка ---------- */
+var nav=$("#nav");
+function onScroll(){nav.classList.toggle("solid",scrollY>40)}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+/* ---------- стрічка ---------- */
+(function(){
+  var w=["Портрети","Love story","Сімʼя","Вагітність","Бренд","Репортаж","Золота година","Плівкові відтінки"];
+  var h="";for(var k=0;k<2;k++)w.forEach(function(x){h+="<span>"+x+"</span><i>✦</i>"});
+  $("#mq").innerHTML=h;
+})();
+
+/* ---------- боке у hero ---------- */
+(function(){
+  var c=$("#bokeh"),x=c.getContext("2d"),W,H,dots=[],mx=0,my=0,tx=0,ty=0;
+  function size(){var r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=c.width=r.width*d;H=c.height=r.height*d;x.scale(1,1)
+    var R=rng(7);dots=[];for(var i=0;i<46;i++){dots.push({x:R(),y:R(),r:(.02+R()*.09),h:18+R()*26,a:.08+R()*.28,s:.2+R()*.8,p:R()*6.28,z:.3+R()*1.2})}}
+  function draw(t){
+    x.globalCompositeOperation="source-over";
+    var g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,"#1a1410");g.addColorStop(.5,"#0f1014");g.addColorStop(1,"#171013");
+    x.fillStyle=g;x.fillRect(0,0,W,H);
+    tx+=(mx-tx)*.04;ty+=(my-ty)*.04;
+    x.globalCompositeOperation="lighter";
+    dots.forEach(function(d){
+      var px=d.x*W+tx*d.z*60+Math.sin(t/4000*d.s+d.p)*30, py=d.y*H+ty*d.z*40+Math.cos(t/5000*d.s+d.p)*24, r=d.r*Math.min(W,H)*.9;
+      var gr=x.createRadialGradient(px,py,r*.1,px,py,r);
+      var a=d.a*(.7+.3*Math.sin(t/1800*d.s+d.p));
+      gr.addColorStop(0,"hsla("+d.h+",85%,62%,"+a+")");gr.addColorStop(.85,"hsla("+d.h+",85%,55%,"+a*.7+")");gr.addColorStop(1,"hsla("+d.h+",85%,50%,0)");
+      x.fillStyle=gr;x.beginPath();x.arc(px,py,r,0,6.283);x.fill();
+    });
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  addEventListener("pointermove",function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+  addEventListener("resize",function(){size();if(reduce)draw(0)});
+  size();draw(0);
+})();
+
+/* ---------- портфоліо: заглушки ---------- */
+var PHOTOS=[
+ {c:"Портрет",t:"Тепло вечора",h:28,r:1.25},{c:"Love story",t:"Ми двоє",h:350,r:.8},{c:"Сім’я",t:"Недільний ранок",h:42,r:1},
+ {c:"Бренд",t:"Майстерня",h:200,r:1.3},{c:"Портрет",t:"Тиха розмова",h:12,r:1.4},{c:"Love story",t:"Золота година",h:36,r:1.1},
+ {c:"Сім’я",t:"Разом",h:330,r:.85},{c:"Портрет",t:"Місто в очах",h:215,r:1.2},{c:"Бренд",t:"Ранкова кава",h:24,r:.9},
+ {c:"Love story",t:"Дощ і парасолька",h:260,r:1.35},{c:"Сім’я",t:"Сміх",h:18,r:1.15},{c:"Портрет",t:"Сяйво",h:310,r:1.0}
+];
+function paint(cv,seed,hue,fig){
+  var x=cv.getContext("2d"),W=cv.width,H=cv.height,R=rng(seed*977+13);
+  var g=x.createLinearGradient(0,0,W*.6,H);
+  g.addColorStop(0,"hsl("+hue+",55%,"+(30+R()*12)+"%)");g.addColorStop(.55,"hsl("+((hue+35)%360)+",45%,16%)");g.addColorStop(1,"hsl("+((hue+200)%360)+",40%,8%)");
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.globalCompositeOperation="lighter";
+  for(var i=0;i<22;i++){var px=R()*W,py=R()*H*.8,r=(.03+R()*.1)*W,gr=x.createRadialGradient(px,py,0,px,py,r);
+    gr.addColorStop(0,"hsla("+(hue+R()*50)+",90%,70%,"+(.15+R()*.3)+")");gr.addColorStop(1,"hsla("+hue+",90%,60%,0)");x.fillStyle=gr;x.beginPath();x.arc(px,py,r,0,6.283);x.fill()}
+  x.globalCompositeOperation="source-over";
+  if(fig){ /* силует людини */
+    x.save();x.filter="blur("+Math.round(W*.004)+"px)";x.fillStyle="rgba(8,7,9,.88)";
+    var cx=W*(.35+R()*.3),hy=H*(.42+R()*.1),hr=W*.085;
+    x.beginPath();x.arc(cx,hy,hr,0,6.283);x.fill();
+    x.beginPath();x.moveTo(cx-hr*.35,hy+hr*.8);x.lineTo(cx+hr*.35,hy+hr*.8);x.lineTo(cx+hr*.5,hy+hr*1.5);
+    x.bezierCurveTo(cx+hr*3.2,hy+hr*1.8,cx+hr*3.4,H,cx+hr*3.4,H);x.lineTo(cx-hr*3.4,H);
+    x.bezierCurveTo(cx-hr*3.4,hy+hr*1.8,cx-hr*3.2,hy+hr*1.8,cx-hr*.5,hy+hr*1.5);x.closePath();x.fill();
+    if(fig===2){var cx2=cx+hr*3.6;x.beginPath();x.arc(cx2,hy+hr*.4,hr*.95,0,6.283);x.fill();x.beginPath();x.moveTo(cx2-hr*2.8,H);x.bezierCurveTo(cx2-hr*2.8,hy+hr*2.2,cx2+hr*2.8,hy+hr*2.2,cx2+hr*2.8,H);x.fill()}
+    x.restore();
+  }
+  var v=x.createRadialGradient(W/2,H/2,W*.25,W/2,H/2,W*.85);v.addColorStop(0,"rgba(0,0,0,0)");v.addColorStop(1,"rgba(0,0,0,.55)");x.fillStyle=v;x.fillRect(0,0,W,H);
+  for(var j=0;j<W*H/90;j++){x.fillStyle="rgba("+(R()>.5?255:0)+","+(R()>.5?255:0)+",0,"+(R()*.05)+")";x.fillRect(R()*W,R()*H,1.4,1.4)}
+}
+var grid=$("#grid"),items=[];
+PHOTOS.forEach(function(p,i){
+  var b=document.createElement("button");b.className="ph";b.type="button";b.dataset.c=p.c;b.setAttribute("aria-label",p.t+", "+p.c);
+  var cv=document.createElement("canvas");cv.width=560;cv.height=Math.round(560*p.r);
+  paint(cv,i+1,p.h,p.c==="Love story"?2:(p.c==="Бренд"?0:1));
+  b.appendChild(cv);b.insertAdjacentHTML("beforeend","<span><b>"+p.t+"</b><small>"+p.c+"</small></span>");
+  b.addEventListener("click",function(){openLb(i)});grid.appendChild(b);items.push(b);
+});
+document.querySelectorAll(".filters button").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll(".filters button").forEach(function(o){o.setAttribute("aria-pressed",o===btn)});
+    var f=btn.dataset.f;items.forEach(function(it){it.style.display=(f==="all"||it.dataset.c===f)?"":"none"});
+  });
+});
+/* перегляд */
+var lb=$("#lb"),cur=0;
+function vis(){return items.map(function(_,i){return i}).filter(function(i){return items[i].style.display!=="none"})}
+function show(i){cur=i;var p=PHOTOS[i],c=$("#lbc");c.width=1000;c.height=Math.round(1000*p.r);paint(c,i+1,p.h,p.c==="Love story"?2:(p.c==="Бренд"?0:1));
+  $("#lbt").innerHTML=p.t+"<small>"+p.c+"</small>"}
+function openLb(i){show(i);lb.classList.add("on");$("#lbx").focus();document.body.style.overflow="hidden"}
+function closeLb(){lb.classList.remove("on");document.body.style.overflow=""}
+function step(d){var v=vis(),k=v.indexOf(cur);show(v[(k+d+v.length)%v.length])}
+$("#lbx").onclick=closeLb;$("#lbp").onclick=function(){step(-1)};$("#lbn").onclick=function(){step(1)};
+lb.addEventListener("click",function(e){if(e.target===lb)closeLb()});
+addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+
+/* портрет фотографа (заглушка) */
+(function(){var c=$("#pc");paint(c,99,24,1)})();
+
+/* ---------- тарифи -> форма ---------- */
+document.querySelectorAll(".pick").forEach(function(b){
+  b.addEventListener("click",function(){
+    $("#f-type").value=b.dataset.type;
+    $("#booking").scrollIntoView({behavior:reduce?"auto":"smooth"});
+    setTimeout(function(){$("#f-name").focus({preventScroll:true})},500);
+  });
+});
+
+/* ---------- форма ---------- */
+var form=$("#form"),dt=$("#f-date");
+(function(){var d=new Date(),m=d.getMonth()+1,dd=d.getDate();dt.min=d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(dd<10?"0":"")+dd})();
+function setErr(id,msg){var i=$("#f-"+id),e=$("#e-"+id);e.textContent=msg||"";i.setAttribute("aria-invalid",msg?"true":"false")}
+function validate(){
+  var ok=true,n=$("#f-name").value.trim(),c=$("#f-contact").value.trim(),t=$("#f-type").value,d=dt.value;
+  setErr("name",n.length<2?"Вкажіть, як до вас звертатись":"");if(n.length<2)ok=false;
+  var digits=c.replace(/\D/g,""),isPhone=/^[+\d\s()\-]+$/.test(c)&&digits.length>=10,isTg=/^@?[A-Za-z0-9_]{5,32}$/.test(c)||/t\.me\//.test(c);
+  setErr("contact",(isPhone||isTg)?"":"Введіть телефон (мінімум 10 цифр) або Telegram, наприклад @name");if(!(isPhone||isTg))ok=false;
+  setErr("type",t?"":"Оберіть вид фотосесії");if(!t)ok=false;
+  var bad=d&&d<dt.min;setErr("date",bad?"Дата вже минула, оберіть іншу":"");if(bad)ok=false;
+  return ok;
+}
+form.addEventListener("input",function(e){if(e.target.getAttribute("aria-invalid")==="true")validate()});
+form.addEventListener("submit",function(e){
+  e.preventDefault();if(!validate()){var f=form.querySelector('[aria-invalid="true"]');if(f)f.focus();return}
+  var v={name:$("#f-name").value.trim(),contact:$("#f-contact").value.trim(),type:$("#f-type").value,date:dt.value,msg:$("#f-msg").value.trim()};
+  var dtxt=v.date?v.date.split("-").reverse().join("."):"не вказано";
+  var text="Нова заявка на фотосесію\nІм’я: "+v.name+"\nКонтакт: "+v.contact+"\nВид: "+v.type+"\nДата: "+dtxt+"\nПобажання: "+(v.msg||"—");
+  var btn=form.querySelector("button[type=submit]");btn.disabled=true;btn.textContent="Надсилаємо…";
+  function done(real){
+    form.style.display="none";var ok=$("#ok");ok.classList.add("on");
+    $("#ok-text").textContent=v.name+", я зв’яжусь із вами найближчим часом за контактом "+v.contact+".";
+    $("#ok-sum").textContent=text;
+    $("#ok-demo").textContent=real?"":"Демо-режим: заявка нікуди не надсилалась. Підключіть відправку в налаштуваннях CONFIG у коді сайту.";
+    ok.scrollIntoView({block:"center",behavior:reduce?"auto":"smooth"});
+  }
+  function fail(){btn.disabled=false;btn.textContent="Надіслати заявку →";alert("Не вдалося надіслати. Напишіть мені в Telegram, будь ласка.")}
+  if(!CONFIG.endpoint){setTimeout(function(){done(false)},500);return}
+  var body,hd={};
+  if(CONFIG.chatId){body=JSON.stringify({chat_id:CONFIG.chatId,text:text});hd["Content-Type"]="application/json"}
+  else{body=JSON.stringify(v);hd["Content-Type"]="application/json";hd["Accept"]="application/json"}
+  fetch(CONFIG.endpoint,{method:"POST",headers:hd,body:body}).then(function(r){r.ok?done(true):fail()}).catch(fail);
+});
+$("#ok-again").onclick=function(){$("#ok").classList.remove("on");form.reset();form.style.display="";var b=form.querySelector("button[type=submit]");b.disabled=false;b.textContent="Надіслати заявку →"};
+</script>
+</body>
+</html>
